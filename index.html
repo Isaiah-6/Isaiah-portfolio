@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <link rel="stylesheet" href="styles.css">
+    <section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contact-form">
+        <input
+            type="text"
+            name="from_name"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            name="from_email"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            name="message"
+            rows="5"
+            placeholder="Your Message"
+            required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="status"></p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
